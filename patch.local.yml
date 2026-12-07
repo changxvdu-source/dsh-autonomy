@@ -1,0 +1,5 @@
+- insert:
+    - id: dsh-autonomy
+      name: ./lib/index.mjs
+      config:
+        persist: true

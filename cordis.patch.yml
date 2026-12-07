@@ -1,0 +1,5 @@
+- insert:
+    - id: dsh-autonomy
+      name: '@local/dsh-autonomy'
+      config:
+        persist: true
